@@ -2,17 +2,16 @@
 
 ## Current state
 
-- Measurement ID: `G-XXXXXXXXXX`
-- Analytics is intentionally disabled while the placeholder is present.
-- No Google Tag Manager script is downloaded and no analytics data is sent.
+- Measurement ID: `G-M3LH95LLW8`
+- Analytics is enabled with the production Measurement ID.
+- The Google tag is loaded centrally by `assets/js/analytics.js` after publication.
 
 ## Activate after publication
 
-1. Create the GA4 property and web data stream for `https://dayahomecleaning.com/`.
-2. Open `assets/js/analytics.js`.
-3. Replace `G-XXXXXXXXXX` with the real Measurement ID.
-4. Publish the change.
-5. Open GA4 Realtime and DebugView to verify the events below.
+1. Publish the committed analytics configuration.
+2. Open `https://dayahomecleaning.com/` in a new browser session.
+3. Open GA4 Realtime to verify `page_view`.
+4. Test the tracked calls to action and confirm their events.
 
 ## Events prepared
 

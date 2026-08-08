@@ -1,7 +1,7 @@
 /* Daya Home Cleaning — GA4 configuration and conversion events.
    The placeholder keeps analytics fully disabled until a real ID is added. */
 const DAYA_ANALYTICS = {
-  measurementId: "G-XXXXXXXXXX",
+  measurementId: "G-M3LH95LLW8",
   debug: false
 };
 
