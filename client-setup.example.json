@@ -1,0 +1,32 @@
+{
+  "companyName": "NEW CLEANING COMPANY",
+  "shortName": "NEW COMPANY",
+  "ownerName": "OWNER NAME",
+  "phoneDisplay": "(000) 000-0000",
+  "phoneE164": "+10000000000",
+  "email": "hello@example.com",
+  "domain": "https://example.com",
+  "estimateUrl": "https://www.smartimateapp.com/CLIENT-estimate",
+  "bookingUrl": "https://www.smartimateapp.com/smart-booking/?company=CLIENT-booking",
+  "googleReviewUrl": "GOOGLE REVIEW URL",
+  "instagramUrl": "INSTAGRAM URL",
+  "primaryArea": "PRIMARY SERVICE AREA",
+  "homeCity": "HOME CITY",
+  "stateName": "STATE NAME",
+  "stateAbbr": "ST",
+  "priorityCities": [
+    { "name": "CITY ONE", "slug": "city-one-st" },
+    { "name": "CITY TWO", "slug": "city-two-st" },
+    { "name": "CITY THREE", "slug": "city-three-st" }
+  ],
+  "brandColor": "#C62828",
+  "ga4": "G-XXXXXXXXXX",
+  "googleRating": "0.0",
+  "googleReviewCount": "0",
+  "smsMessage": "Hi! I found NEW CLEANING COMPANY online and would like to request a cleaning quote.",
+  "reviews": [
+    { "name": "CUSTOMER ONE", "text": "REAL GOOGLE REVIEW ONE" },
+    { "name": "CUSTOMER TWO", "text": "REAL GOOGLE REVIEW TWO" },
+    { "name": "CUSTOMER THREE", "text": "REAL GOOGLE REVIEW THREE" }
+  ]
+}

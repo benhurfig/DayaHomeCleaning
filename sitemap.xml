@@ -1,69 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lmhomecleaning.com/</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://dayahomecleaning.com/</loc>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://lmhomecleaning.com/privacy-policy.html</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://dayahomecleaning.com/privacy-policy.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
-    <loc>https://lmhomecleaning.com/terms-of-service.html</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://dayahomecleaning.com/terms-of-service.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
-    <loc>https://lmhomecleaning.com/disclaimer.html</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://dayahomecleaning.com/disclaimer.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
-    <loc>https://lmhomecleaning.com/regular-house-cleaning.html</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://dayahomecleaning.com/regular-house-cleaning.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lmhomecleaning.com/deep-cleaning.html</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://dayahomecleaning.com/deep-cleaning.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lmhomecleaning.com/move-in-move-out-cleaning.html</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://dayahomecleaning.com/move-in-move-out-cleaning.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lmhomecleaning.com/post-construction-cleaning.html</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://dayahomecleaning.com/post-construction-cleaning.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://lmhomecleaning.com/house-cleaning-wayland-ma.html</loc>
-    <lastmod>2026-08-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lmhomecleaning.com/house-cleaning-concord-ma.html</loc>
-    <lastmod>2026-08-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lmhomecleaning.com/house-cleaning-acton-ma.html</loc>
-    <lastmod>2026-08-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://dayahomecleaning.com/house-cleaning-quincy-ma.html</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dayahomecleaning.com/house-cleaning-weymouth-ma.html</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dayahomecleaning.com/house-cleaning-hanover-ma.html</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dayahomecleaning.com/house-cleaning-hingham-ma.html</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dayahomecleaning.com/house-cleaning-braintree-ma.html</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

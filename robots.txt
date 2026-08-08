@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lmhomecleaning.com/sitemap.xml
+Sitemap: https://dayahomecleaning.com/sitemap.xml

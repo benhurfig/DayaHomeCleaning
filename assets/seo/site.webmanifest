@@ -1,0 +1,11 @@
+{
+  "name":"Daya Home Cleaning",
+  "short_name":"Daya Cleaning",
+  "description":"Residential cleaning in Quincy and nearby Massachusetts communities.",
+  "start_url":"/",
+  "scope":"/",
+  "display":"standalone",
+  "background_color":"#FFFFFF",
+  "theme_color":"#6D3FD1",
+  "icons":[{"src":"/apple-touch-icon.png","sizes":"192x192","type":"image/png","purpose":"any maskable"}]
+}
